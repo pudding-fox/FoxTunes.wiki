@@ -1,0 +1,1 @@
+foxtunes does not collect personal information of any kind from its users.
